@@ -348,6 +348,7 @@
 更全面的列表请参考：[营销工具清单](https://github.com/mahseema/awesome-ai-tools/blob/main/marketing.md)。
 
 - **[Jasper AI](https://www.jasper.ai/)**：用于生成博客、邮件和广告文案的AI工具。  
+- **[Sofia](https://www.sofia-post.com/en)**：将商家提供的照片转成社交媒体文案，可在 WhatsApp 中核对并安排发布时间。
 - **[Mutiny](https://www.mutinyhq.com/)**：利用AI提高网站转化率的个性化平台。  
 - **[Clearbit](https://clearbit.com/)**：提供数据增强与潜在客户分析功能。  
 - **[Seventh Sense](https://www.theseventhsense.com/)**：优化邮件发送时间的AI工具。  
